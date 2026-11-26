@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use MS-GNN, please cite the paper and this software."
+authors:
+  - family-names: Palermo
+    given-names: Marcelo Benedeti
+    orcid: "https://orcid.org/[TODO: your ORCID]"
+    affiliation: "PPGCA/UNISINOS, Brazil"
+  - family-names: Vial Roehe
+    given-names: Adriana
+    affiliation: "UFCSPA, Brazil"
+  - family-names: Nunes dos Santos
+    given-names: Raíssa
+    affiliation: "UFCSPA, Brazil"
+  - family-names: da Costa
+    given-names: Cristiano André
+    orcid: "https://orcid.org/[TODO: supervisor ORCID]"
+    affiliation: "PPGCA/UNISINOS, Brazil"
+title: "MS-GNN: Multimodal Spatial Graph Neural Network"
+version: "1.0.0"
+date-released: "2026-11-26"
+license: "PolyForm-Noncommercial-1.0.0"
+repository-code: "https://github.com/[TODO: your username]/MS-GNN"
